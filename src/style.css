@@ -179,3 +179,61 @@ body{
 }
 
 
+@media (max-width: 600px) {
+    .heading{
+        font-size: 1.5rem;
+        text-align: center;
+        padding: 0 12px;
+    }
+
+    .dashboard{
+        gap: 35px;
+        margin-top: 25px;
+        padding: 0 15px 30px;
+    }
+
+    .card{
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .box1 h2, .box3 h2{
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    .box2, .card > div:last-child{
+        width: 100%;
+        padding: 10px 15px;
+    }
+
+    .count{
+        width: 100%;
+        min-height: 90px;
+    }
+
+    .value, .random{
+        font-size: 2rem;
+    }
+
+    .num{
+        font-size: 16px;
+        margin: 15px 5px;
+        text-align: center;
+    }
+
+    .btns{
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .btn1, .btn2, .btn3, .btnrand{
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+
+    .btnrand{
+        margin: 15px 0;
+        width: 100%;
+    }
+}
